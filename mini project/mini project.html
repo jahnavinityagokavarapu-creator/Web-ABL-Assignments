@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Veeranjaneya Travels</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f9ff;
+    color: #333;
+}
+
+/* Navigation */
+header {
+    background: #073b66;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    color: #ffcc33;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* Home */
+.home {
+    height: 480px;
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600")
+    center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.home h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #ff9800;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Sections */
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #073b66;
+    margin-bottom: 25px;
+}
+
+/* Destination cards */
+.places {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    width: 270px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #ccc;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px;
+    color: #073b66;
+}
+
+.card p {
+    padding: 0 12px;
+    margin-bottom: 12px;
+}
+
+/* About */
+.about {
+    background: #e4f2ff;
+    line-height: 1.8;
+}
+
+/* Booking */
+.booking {
+    background: white;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+form button {
+    width: 100%;
+}
+
+/* Contact */
+.contact {
+    background: #073b66;
+    color: white;
+}
+
+.contact h2 {
+    color: #ffcc33;
+}
+
+footer {
+    background: #021f38;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .home h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <h1>✈ VEERANJANEYA TRAVELS</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#destinations">Places</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<div class="home" id="home">
+    <h1>Welcome to Veeranjaneya Travels</h1>
+
+    <p>Explore Beautiful Destinations With Us!</p>
+
+    <a href="#destinations" class="btn">
+        Explore Now
+    </a>
+</div>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2>About Us</h2>
+
+    <p>
+        Veeranjaneya Travels is your trusted travel partner.
+        We help people explore beautiful tourist destinations
+        with comfortable journeys and memorable experiences.
+
+        Our goal is to make every trip enjoyable, safe and
+        affordable.
+    </p>
+</section>
+
+<!-- Destinations -->
+<section id="destinations">
+    <h2>Popular Destinations</h2>
+
+    <div class="places">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600">
+            <h3>Agra</h3>
+            <p>Explore the beautiful Taj Mahal.</p>
+            <p><b>Package: ₹5,000</b></p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600">
+            <h3>Kerala</h3>
+            <p>Enjoy beautiful nature and backwaters.</p>
+            <p><b>Package: ₹7,000</b></p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600">
+            <h3>Goa</h3>
+            <p>Enjoy beaches and beautiful sunsets.</p>
+            <p><b>Package: ₹6,000</b></p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?w=600">
+            <h3>Jaipur</h3>
+            <p>Discover forts and royal palaces.</p>
+            <p><b>Package: ₹8,000</b></p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Booking -->
+<section class="booking" id="booking">
+
+    <h2>Book Your Trip</h2>
+
+    <form id="bookingForm">
+
+        <input type="text"
+        id="name"
+        placeholder="Enter Your Name"
+        required>
+
+        <input type="email"
+        id="email"
+        placeholder="Enter Your Email"
+        required>
+
+        <input type="tel"
+        id="phone"
+        placeholder="Enter Phone Number"
+        pattern="[0-9]{10}"
+        required>
+
+        <select id="destination" required>
+            <option value="">Select Destination</option>
+            <option>Agra</option>
+            <option>Kerala</option>
+            <option>Goa</option>
+            <option>Jaipur</option>
+        </select>
+
+        <input type="date" id="date" required>
+
+        <input type="number"
+        id="people"
+        placeholder="Number of Travellers"
+        min="1"
+        required>
+
+        <button type="submit" class="btn">
+            Submit Booking
+        </button>
+
+    </form>
+
+    <p id="message"></p>
+
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>📍 Location: Andhra Pradesh, India</p>
+
+    <p>📞 Phone: +91 9876543210</p>
+
+    <p>✉ Email: veeranjaneyatravels@gmail.com</p>
+
+    <p>🌐 Website: www.veeranjaneyatravels.com</p>
+
+</section>
+
+<footer>
+    <p>
+        © 2026 Veeranjaneya Travels.
+        All Rights Reserved.
+    </p>
+    <p>Travel More, Worry Less!</p>
+</footer>
+
+<script>
+
+document.getElementById("bookingForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let destination =
+    document.getElementById("destination").value;
+
+    document.getElementById("message").innerHTML =
+    "Thank you " + name +
+    "! Your booking request for " +
+    destination + " has been received.";
+
+    document.getElementById("message").style.color =
+    "green";
+
+    this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
